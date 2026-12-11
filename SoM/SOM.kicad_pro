@@ -587,7 +587,6 @@
         "bus_width": 12,
         "clearance": 0.1016,
         "diff_pair_gap": 0.1016,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.108204,
         "line_style": 0,
         "microvia_diameter": 0.45,
@@ -606,7 +605,6 @@
         "bus_width": 12,
         "clearance": 0.1016,
         "diff_pair_gap": 0.1016,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.1016,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -625,7 +623,6 @@
         "bus_width": 12,
         "clearance": 0.1016,
         "diff_pair_gap": 0.1016,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.1016,
         "line_style": 0,
         "microvia_diameter": 0.45,
@@ -1059,7 +1056,7 @@
       "model_mode": 0,
       "workbook_filename": ""
     },
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "/SOM/FPGA_Top_Module/FPGAAA",
     "plot_directory": "./",
     "reuse_designators": true,
     "space_save_all_events": true,
@@ -1078,7 +1075,7 @@
         "uuid": "c757b8cf-3468-4400-9bb6-90fe91f2fe05"
       }
     ],
-    "used_designators": "",
+    "used_designators": "Q1,Q3,U3-4,U6-10,R26-36,R42-63,JP1-7,JP10-16,J2-8,#PWR1-2,#PWR17,#PWR21,#PWR48-60,#PWR70-90,#FLG1,D2,D4,C1-2,C44-45,C48-53,SW1-2",
     "variants": []
   },
   "sheets": [
@@ -1091,16 +1088,24 @@
       "FPGA_Top_Module"
     ],
     [
-      "d5c9031f-311f-4ea0-a191-d9f2e727dab4",
+      "9143155b-58f2-4306-8329-3f6b13e194fc",
+      "FPGA_Top_IO"
+    ],
+    [
+      "fd33efea-dc8a-4f1b-9e20-cbd2d480a3fa",
       "FPGA_IO_Config"
+    ],
+    [
+      "7280a396-e607-44bf-be61-b19cb8365533",
+      "Flash"
     ],
     [
       "cbba5140-43fc-424d-9dc8-67ac050c1c84",
       "FPGA_Power"
     ],
     [
-      "7280a396-e607-44bf-be61-b19cb8365533",
-      "Flash"
+      "f2eba549-c97a-4d4c-b70c-46a5c14e7e58",
+      "Measurement_Point"
     ],
     [
       "ba626ee9-3d0b-42fb-8b3a-d778a0c9c44b",

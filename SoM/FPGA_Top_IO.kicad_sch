@@ -1,0 +1,4852 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1227c6d9-468f-48be-ac33-1d6521fe346a")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Bridged12"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+2V5"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+2V5"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+2V5\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+2V5_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+2V5_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 111.76 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05c89b9b-a7c6-424f-b45b-58f37774cbe3")
+	)
+	(junction
+		(at 85.725 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d673232-ed40-40eb-93f1-d2e98840595e")
+	)
+	(junction
+		(at 160.02 90.805)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1300debc-b7ef-418a-a08e-7cd3fdccde67")
+	)
+	(junction
+		(at 160.02 128.905)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18c96319-6851-42d1-804b-86ad3886a5da")
+	)
+	(junction
+		(at 147.32 128.905)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a138bdb-8a1a-40d6-8e69-bfecf6e6b260")
+	)
+	(junction
+		(at 147.955 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1fe54427-741e-4187-82cb-a5afa6b8903f")
+	)
+	(junction
+		(at 160.02 71.755)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30eccaf6-2880-41cc-aa45-4d854a9e1b58")
+	)
+	(junction
+		(at 118.11 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33d87efc-14a9-40e3-949e-5b7ad9fe9c80")
+	)
+	(junction
+		(at 147.32 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49aafc44-b40f-4480-8b3e-0ca839def30a")
+	)
+	(junction
+		(at 92.71 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4daf0c8d-1d64-421f-83b6-357ed6aada60")
+	)
+	(junction
+		(at 71.755 71.755)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d22f804-87e5-4321-b579-53de4e409310")
+	)
+	(junction
+		(at 160.02 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e2c7821-ebb6-4018-8c04-54e6d60c2adb")
+	)
+	(junction
+		(at 147.32 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61fb091b-3748-43bd-8efe-a712b372c95b")
+	)
+	(junction
+		(at 71.755 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6995a6c6-3119-464f-9b10-19673aa862d8")
+	)
+	(junction
+		(at 99.06 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e6f7166-a662-408f-9273-c85b5451e12a")
+	)
+	(junction
+		(at 147.32 71.755)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85c7d2ae-fa1d-4c60-ab54-982080dbcc8e")
+	)
+	(junction
+		(at 160.02 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94375a30-b928-4b7b-b8e0-68a6a640bfd9")
+	)
+	(junction
+		(at 105.41 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0f19a63-25d3-4a87-9271-aecff6b024eb")
+	)
+	(junction
+		(at 147.32 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a44b44f4-1793-4c04-a886-2e831926c0f7")
+	)
+	(junction
+		(at 160.655 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a74728c6-69f7-4fa4-937a-508f762c3455")
+	)
+	(junction
+		(at 147.32 90.805)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "beaffba0-1b32-490c-94fb-dad82ca9b91e")
+	)
+	(junction
+		(at 124.46 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5da3a28-c166-47b6-b67a-e6ec674fa507")
+	)
+	(junction
+		(at 160.02 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f13d7717-2169-45aa-b395-6ae9d8b14495")
+	)
+	(junction
+		(at 130.81 61.595)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2a257b2-70b4-4b6c-8c9b-c99ab60426ce")
+	)
+	(junction
+		(at 147.32 109.855)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f90b0421-17d2-44ba-8254-56248bfa16e9")
+	)
+	(junction
+		(at 160.02 109.855)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd647a20-5a30-49d8-a1e8-698aa7482827")
+	)
+	(bus_entry
+		(at 102.87 144.145)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77f4cb71-da20-4e5e-8da5-c4554ba0545f")
+	)
+	(bus_entry
+		(at 96.52 144.145)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cbf2e5d-4598-40e5-97a5-1523190104f7")
+	)
+	(bus_entry
+		(at 90.17 144.145)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83479921-19e2-4911-902a-adce6c6834f5")
+	)
+	(bus_entry
+		(at 115.57 144.145)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83d73a58-67b9-4c70-8cf9-c205fa2c25ab")
+	)
+	(bus_entry
+		(at 121.92 144.145)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b88f21c-e534-4ff1-a64d-f90ff826296e")
+	)
+	(bus_entry
+		(at 109.22 144.145)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9728616-bdb2-4c2f-a08c-23c33bfaabd4")
+	)
+	(bus_entry
+		(at 128.27 144.145)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20e305a-c02e-4646-91b6-5a9cd59ddb3d")
+	)
+	(wire
+		(pts
+			(xy 111.76 61.595) (xy 118.11 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01fbe454-8508-4cbb-85dd-597e6153df5f")
+	)
+	(wire
+		(pts
+			(xy 147.32 106.045) (xy 147.32 109.855)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04258492-e237-4a81-82dd-029f2d0204f9")
+	)
+	(wire
+		(pts
+			(xy 105.41 95.885) (xy 105.41 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0488e41b-689b-4c55-9690-8b8abd097e33")
+	)
+	(wire
+		(pts
+			(xy 147.955 57.785) (xy 147.955 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06a6e8ec-4bff-43ac-a391-08517e94174b")
+	)
+	(wire
+		(pts
+			(xy 109.22 90.805) (xy 147.32 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0718f5f6-ac9b-4f15-afd3-d37118063a47")
+	)
+	(wire
+		(pts
+			(xy 147.32 90.805) (xy 149.86 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09668c2c-188e-4d4c-a291-fccdae35ce1b")
+	)
+	(wire
+		(pts
+			(xy 147.32 109.855) (xy 149.86 109.855)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a79580f-0b9f-47cd-977e-a69e2cd44cc9")
+	)
+	(wire
+		(pts
+			(xy 111.76 105.41) (xy 111.76 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11c1fef6-71e2-4791-8521-e9134c5b1e28")
+	)
+	(wire
+		(pts
+			(xy 160.02 119.38) (xy 177.165 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "165f02c0-b543-40cc-a4f8-7e3bfe90fbc0")
+	)
+	(wire
+		(pts
+			(xy 147.32 115.57) (xy 147.32 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c78a597-be16-43c5-b3d5-cb41bba4a6c3")
+	)
+	(wire
+		(pts
+			(xy 157.48 128.905) (xy 160.02 128.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1df9fd5a-b42c-4060-8f12-cacd5cc0a2eb")
+	)
+	(wire
+		(pts
+			(xy 147.32 67.945) (xy 147.32 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "204567a0-cb00-4c9d-9e4e-605ebb04e0d7")
+	)
+	(wire
+		(pts
+			(xy 96.52 71.755) (xy 147.32 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22871181-a247-4cc3-9cd3-a683921ea39c")
+	)
+	(bus
+		(pts
+			(xy 206.375 102.87) (xy 215.265 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23fd2659-c223-428c-aea5-dd847622701e")
+	)
+	(wire
+		(pts
+			(xy 147.32 119.38) (xy 149.86 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2693a97e-56ef-4e55-87cc-621225f8949b")
+	)
+	(wire
+		(pts
+			(xy 115.57 100.33) (xy 147.32 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29ab2afc-f922-4ad4-96cb-1c4927c99e25")
+	)
+	(wire
+		(pts
+			(xy 124.46 124.46) (xy 124.46 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29ecd791-1ca0-45f4-a7ef-1e63134de472")
+	)
+	(wire
+		(pts
+			(xy 147.32 100.33) (xy 149.86 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cd1b9cf-96db-45dd-8c5d-d9156b684f36")
+	)
+	(wire
+		(pts
+			(xy 160.655 57.785) (xy 160.655 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ed684a7-fcd4-4fe7-bbb7-7a6bfea2c223")
+	)
+	(wire
+		(pts
+			(xy 130.81 61.595) (xy 147.955 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "305dd9b5-bfbf-47ec-9baa-8e64ef2eea32")
+	)
+	(bus
+		(pts
+			(xy 206.375 87.63) (xy 215.265 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "347d0437-97c7-4184-b267-e7cd659596d6")
+	)
+	(wire
+		(pts
+			(xy 147.32 86.995) (xy 147.32 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "378dd753-282e-4de2-aa74-420ac6f2b8b5")
+	)
+	(wire
+		(pts
+			(xy 92.71 76.835) (xy 92.71 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3db7e6aa-09ab-4a0d-bc18-c225b661cb7c")
+	)
+	(wire
+		(pts
+			(xy 71.755 61.595) (xy 92.71 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "415b56e6-6e1f-43e0-a6cc-d6e67207d244")
+	)
+	(wire
+		(pts
+			(xy 118.11 61.595) (xy 124.46 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "480f27ae-5ed2-4221-ae78-19ac646d9bc8")
+	)
+	(wire
+		(pts
+			(xy 157.48 109.855) (xy 160.02 109.855)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48708608-355f-46bc-8b96-5635dffb99b7")
+	)
+	(wire
+		(pts
+			(xy 124.46 61.595) (xy 124.46 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ca9bbbe-a77f-4b9e-bdbe-067d11c2a609")
+	)
+	(wire
+		(pts
+			(xy 160.02 81.28) (xy 177.165 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cdf1034-01e4-42c2-8b0b-489524d5ab2f")
+	)
+	(wire
+		(pts
+			(xy 134.62 128.905) (xy 147.32 128.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5444376f-c2bb-4447-8109-1053a33679d4")
+	)
+	(wire
+		(pts
+			(xy 160.655 61.595) (xy 177.165 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a07398f-a7d6-4ce3-8f72-dc66130ac94a")
+	)
+	(wire
+		(pts
+			(xy 160.02 115.57) (xy 160.02 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ace4797-2ee9-445b-a048-19aafc2db691")
+	)
+	(bus
+		(pts
+			(xy 206.375 92.71) (xy 215.265 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61293c8d-a191-4eda-9b65-84930aea1565")
+	)
+	(wire
+		(pts
+			(xy 147.32 71.755) (xy 149.86 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62f504ab-4e49-43a4-bcec-676121202f6e")
+	)
+	(wire
+		(pts
+			(xy 71.755 59.055) (xy 71.755 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "641d6460-bf0b-45e9-9cd4-6bed7e24b317")
+	)
+	(wire
+		(pts
+			(xy 147.32 128.905) (xy 149.86 128.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "656757a5-6f7f-429d-b18e-72b785576969")
+	)
+	(wire
+		(pts
+			(xy 71.755 70.485) (xy 71.755 75.565)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66834bab-6ff2-4db9-8978-f8bf838773de")
+	)
+	(wire
+		(pts
+			(xy 157.48 90.805) (xy 160.02 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a52ebe0-0781-4be1-9437-85189aac13fa")
+	)
+	(bus
+		(pts
+			(xy 121.92 144.145) (xy 128.27 144.145)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cbb806a-1391-4a5e-a5bd-035fdebb81f3")
+	)
+	(wire
+		(pts
+			(xy 99.06 61.595) (xy 105.41 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ddf374e-5593-41ee-ae3c-c176d9ec463d")
+	)
+	(wire
+		(pts
+			(xy 130.81 61.595) (xy 130.81 123.825)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7378b556-ef75-410c-8d6a-98b0c7b237dc")
+	)
+	(wire
+		(pts
+			(xy 111.76 61.595) (xy 111.76 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78de4752-ebda-461e-87b5-a50dc9666ab0")
+	)
+	(wire
+		(pts
+			(xy 157.48 81.28) (xy 160.02 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b1fadd4-816c-482e-ac8e-ff086aa8cf87")
+	)
+	(wire
+		(pts
+			(xy 121.92 109.855) (xy 147.32 109.855)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b8b60a3-81c2-486a-840f-585870ee11b0")
+	)
+	(wire
+		(pts
+			(xy 85.725 62.865) (xy 85.725 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cf688c8-241e-4c78-b1c5-8b41a9c0ca77")
+	)
+	(wire
+		(pts
+			(xy 160.02 106.045) (xy 160.02 109.855)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7de48fc3-706a-4d4f-81fb-d5509af82621")
+	)
+	(bus
+		(pts
+			(xy 90.17 144.145) (xy 96.52 144.145)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8079f165-3322-44fc-be8d-093b3e21c9dd")
+	)
+	(wire
+		(pts
+			(xy 206.375 125.73) (xy 213.995 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "860bebde-27c5-428e-b898-bba84795d856")
+	)
+	(wire
+		(pts
+			(xy 158.115 61.595) (xy 160.655 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a5f9b5e-2ef3-47e2-acc0-a42a33bd3eb4")
+	)
+	(wire
+		(pts
+			(xy 160.02 67.945) (xy 160.02 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b1f0210-39b0-4083-a280-791a803a3074")
+	)
+	(bus
+		(pts
+			(xy 115.57 144.145) (xy 121.92 144.145)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b46b80c-f19e-4185-a2e5-b345eaacda36")
+	)
+	(wire
+		(pts
+			(xy 160.02 71.755) (xy 177.165 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c5876f2-1477-40b6-a04f-8b16ee680c4b")
+	)
+	(wire
+		(pts
+			(xy 118.11 114.935) (xy 118.11 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9017678e-6871-4d14-94ed-eb6b5d06474f")
+	)
+	(wire
+		(pts
+			(xy 157.48 71.755) (xy 160.02 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9315356e-4ee3-4870-9bd2-e6a61a4c6543")
+	)
+	(wire
+		(pts
+			(xy 71.755 62.865) (xy 71.755 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "932b6acd-c73b-4732-a6dc-d2127319aba0")
+	)
+	(wire
+		(pts
+			(xy 118.11 61.595) (xy 118.11 104.775)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "944bab27-ea9f-4ca2-b817-579398edacb3")
+	)
+	(wire
+		(pts
+			(xy 160.02 109.855) (xy 177.165 109.855)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9606e1c3-91a6-4b18-8ffe-eb558baffb66")
+	)
+	(bus
+		(pts
+			(xy 206.375 100.33) (xy 215.265 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ce12a1c-c189-4b81-9c82-bf2eefba9d62")
+	)
+	(wire
+		(pts
+			(xy 160.02 96.52) (xy 160.02 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7639be8-b01e-4457-8a6e-bd81aedacefb")
+	)
+	(wire
+		(pts
+			(xy 71.755 71.755) (xy 85.725 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7fabf01-f873-453a-b504-4587105e3f4a")
+	)
+	(wire
+		(pts
+			(xy 99.06 61.595) (xy 99.06 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a808aef5-b92c-48b6-9a97-2b709fdb597d")
+	)
+	(wire
+		(pts
+			(xy 147.32 125.095) (xy 147.32 128.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae6ee6e4-f015-4645-85b2-d1f90735a0a9")
+	)
+	(wire
+		(pts
+			(xy 147.32 96.52) (xy 147.32 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae7ce6fd-e018-482c-ba1b-93532b9a695b")
+	)
+	(wire
+		(pts
+			(xy 130.81 133.985) (xy 130.81 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae960e1b-8987-4a04-899b-2d03895d54ce")
+	)
+	(bus
+		(pts
+			(xy 206.375 85.09) (xy 215.265 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1653e5c-77b8-4ee8-9da7-d8a4fa543657")
+	)
+	(wire
+		(pts
+			(xy 105.41 61.595) (xy 105.41 85.725)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1c4e3f1-4715-4c20-bbbe-68e551e2ec2d")
+	)
+	(wire
+		(pts
+			(xy 85.725 70.485) (xy 85.725 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2cc0cfe-2e20-4f03-9bd8-f1fa22502e68")
+	)
+	(wire
+		(pts
+			(xy 102.87 81.28) (xy 147.32 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7726d4c-93cb-4d5b-a111-e15dbd66a4b2")
+	)
+	(bus
+		(pts
+			(xy 85.09 144.145) (xy 90.17 144.145)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9228cd2-01d9-4cf7-a40a-0566f7929c7e")
+	)
+	(wire
+		(pts
+			(xy 160.02 128.905) (xy 177.165 128.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb27811e-990c-48b3-8374-ec9c22a879c6")
+	)
+	(wire
+		(pts
+			(xy 124.46 61.595) (xy 130.81 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beb63df0-aedf-48a4-beba-e50d1a4ad332")
+	)
+	(wire
+		(pts
+			(xy 160.02 77.47) (xy 160.02 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bebf1165-aaa4-4f89-886f-e53aee0cd9ea")
+	)
+	(wire
+		(pts
+			(xy 92.71 61.595) (xy 92.71 66.675)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c081cc36-26b7-445b-8eb4-0ec5fd096259")
+	)
+	(wire
+		(pts
+			(xy 160.02 90.805) (xy 177.165 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0bf7957-b064-4a4b-9c0d-c346c40b8efc")
+	)
+	(wire
+		(pts
+			(xy 160.02 100.33) (xy 177.165 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7cdc8ab-f274-4b36-9bc8-142334fbeedc")
+	)
+	(bus
+		(pts
+			(xy 206.375 107.95) (xy 215.265 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3b01b82-e0f7-4c65-a396-428198fa09be")
+	)
+	(wire
+		(pts
+			(xy 128.27 119.38) (xy 147.32 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3bb52b3-04d0-47ea-bcb8-746d068ef96a")
+	)
+	(bus
+		(pts
+			(xy 102.87 144.145) (xy 109.22 144.145)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d976e80c-a186-41af-8e82-bb99d52d84ee")
+	)
+	(wire
+		(pts
+			(xy 147.955 61.595) (xy 150.495 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da904dc3-c644-48ca-8e80-dff5b57106b0")
+	)
+	(wire
+		(pts
+			(xy 99.06 86.36) (xy 99.06 141.605)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbb867d0-251c-4da0-a88b-2d2ed0ce7327")
+	)
+	(bus
+		(pts
+			(xy 206.375 95.25) (xy 215.265 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df76d249-6190-48d2-8dea-14ac3a9ec494")
+	)
+	(wire
+		(pts
+			(xy 157.48 119.38) (xy 160.02 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfbb52de-7097-41b0-93ea-850f4206a732")
+	)
+	(wire
+		(pts
+			(xy 160.02 125.095) (xy 160.02 128.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfce0664-9c8d-4235-8590-5bbd1fe8834b")
+	)
+	(wire
+		(pts
+			(xy 157.48 100.33) (xy 160.02 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1e38146-3aae-4180-a7d9-fd8d428810b8")
+	)
+	(bus
+		(pts
+			(xy 109.22 144.145) (xy 115.57 144.145)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9dd6d0e-60e2-4363-b12f-3e3c0814b497")
+	)
+	(wire
+		(pts
+			(xy 92.71 61.595) (xy 99.06 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb5187b7-0b56-4265-95b4-82409ae39b8d")
+	)
+	(wire
+		(pts
+			(xy 105.41 61.595) (xy 111.76 61.595)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebf38523-ed8d-44dc-916b-c9b10c826117")
+	)
+	(wire
+		(pts
+			(xy 160.02 86.995) (xy 160.02 90.805)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebf71063-4d8c-4c23-93d4-3397f9c059f5")
+	)
+	(bus
+		(pts
+			(xy 96.52 144.145) (xy 102.87 144.145)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed05708c-eb75-4173-bc77-92fcc2e04878")
+	)
+	(wire
+		(pts
+			(xy 147.32 77.47) (xy 147.32 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efdacbd0-1dad-43ee-8ab7-f88e0f9f0c10")
+	)
+	(wire
+		(pts
+			(xy 147.32 81.28) (xy 149.86 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9050d26-7ac1-48f9-9da6-ec05972a4209")
+	)
+	(bus
+		(pts
+			(xy 206.375 110.49) (xy 215.265 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcf86bdd-ba45-4f01-a016-58092df8c9a7")
+	)
+	(label "EA"
+		(at 124.46 141.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b29ada4-7898-4fb8-94b7-962e0b3dee13")
+	)
+	(label "NB"
+		(at 118.11 141.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1eb344a6-1742-473d-932b-3798839c3dd2")
+	)
+	(label "CLK0"
+		(at 213.995 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c5e2f03-7e07-4363-93eb-1b130f5dba74")
+	)
+	(label "SA"
+		(at 105.41 141.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f4c5885-e97b-4113-94e4-333bf374f0d0")
+	)
+	(label "EB"
+		(at 130.81 141.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ab51957-cc7a-4265-b3ef-e3406f08a92f")
+	)
+	(label "WB"
+		(at 99.06 141.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "719f3adb-6a37-408a-bc3e-d6bf9ce4c677")
+	)
+	(label "WC"
+		(at 92.71 141.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f6d80ff-9d20-4655-b947-9de93c2d4500")
+	)
+	(label "NA"
+		(at 111.76 141.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7724d21-82d6-4fb9-9fde-56d69c618f39")
+	)
+	(hierarchical_label "VDD_SA_FPGA"
+		(shape input)
+		(at 160.02 86.995 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00631b7b-2df9-4d64-ad38-b5f7d63e6d24")
+	)
+	(hierarchical_label "{East_A}"
+		(shape bidirectional)
+		(at 215.265 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0383c64d-f68f-4510-9ea7-8059e9e31898")
+	)
+	(hierarchical_label "VDD_SA_SRC"
+		(shape input)
+		(at 147.32 86.995 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "09c2b803-76f4-4d01-9a4a-3db94da10f38")
+	)
+	(hierarchical_label "VDD_NA_FPGA"
+		(shape input)
+		(at 160.02 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0aba48fc-3be6-4bcd-a6b0-b3b72c5d14eb")
+	)
+	(hierarchical_label "{West_C}"
+		(shape bidirectional)
+		(at 215.265 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1426391e-2025-4040-a6f6-fdaaf1230010")
+	)
+	(hierarchical_label "VDD_NB_FPGA"
+		(shape input)
+		(at 160.02 106.045 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1c1e3cd6-0f67-44d3-893c-7396a72b425b")
+	)
+	(hierarchical_label "{North_B}"
+		(shape bidirectional)
+		(at 215.265 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d235be7-4a18-4ab7-a572-7aa8c4fe1206")
+	)
+	(hierarchical_label "VDD_EB_SRC"
+		(shape input)
+		(at 147.32 125.095 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2c9caef9-e661-4392-b895-cf785250cb79")
+	)
+	(hierarchical_label "VDD_NA_SRC"
+		(shape input)
+		(at 147.32 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36b33fed-9930-4f7b-87aa-0a289fa0ad86")
+	)
+	(hierarchical_label "VDD_SB_FPGA"
+		(shape input)
+		(at 160.655 57.785 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3bf9cb15-daf8-4426-b5b4-5518769f821b")
+	)
+	(hierarchical_label "{East_B}"
+		(shape bidirectional)
+		(at 215.265 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c011ab4-e190-430f-b3c6-dd4e5cfb40ec")
+	)
+	(hierarchical_label "{South_A}"
+		(shape bidirectional)
+		(at 215.265 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5417c4cd-da77-4d80-b1e3-4c3a9f86fca4")
+	)
+	(hierarchical_label "{West_B}"
+		(shape bidirectional)
+		(at 215.265 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5932ce71-d368-4422-81e8-0eb206d91443")
+	)
+	(hierarchical_label "VDD_EB_FPGA"
+		(shape input)
+		(at 160.02 125.095 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "638755c4-cf23-4dee-9010-d7481409213a")
+	)
+	(hierarchical_label "VDD_SB_SRC"
+		(shape input)
+		(at 147.955 57.785 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6f3dc568-78f7-4aa3-b8c1-3216c5cd496c")
+	)
+	(hierarchical_label "{North_A}"
+		(shape bidirectional)
+		(at 215.265 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "750a5821-14ee-4e21-bb47-bb4b3260dc83")
+	)
+	(hierarchical_label "VDD_EA_FPGA"
+		(shape input)
+		(at 160.02 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7a968224-0cc6-4024-810a-eb94c2b2bc65")
+	)
+	(hierarchical_label "VDD_EA_SRC"
+		(shape input)
+		(at 147.32 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8235731d-118d-4555-a893-20101088d2a8")
+	)
+	(hierarchical_label "VDD_WC_SRC"
+		(shape input)
+		(at 147.32 67.945 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "91deab3b-f9aa-4d70-8e48-6d99b2f421a5")
+	)
+	(hierarchical_label "{South_B}"
+		(shape bidirectional)
+		(at 215.265 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c855fdf-1f2f-4779-adff-b08206eac0ad")
+	)
+	(hierarchical_label "{VDD_EX}"
+		(shape input)
+		(at 85.09 144.145 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ac3730a3-3f92-4541-93d6-e0b425b0b9c9")
+	)
+	(hierarchical_label "VDD_NB_SRC"
+		(shape input)
+		(at 147.32 106.045 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b9935ac7-b267-4de5-a3d0-1099a9f5822c")
+	)
+	(hierarchical_label "VDD_WC_FPGA"
+		(shape input)
+		(at 160.02 67.945 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc1e1b75-f34c-428d-b3c0-7e6ac46c7e37")
+	)
+	(hierarchical_label "VDD_WB_SRC"
+		(shape input)
+		(at 147.32 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d35e8b2c-f41b-41b1-a637-959ad3f5c0d6")
+	)
+	(hierarchical_label "VDD_WB_FPGA"
+		(shape input)
+		(at 160.02 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e08caf42-e598-4d87-bbba-62d0ae761858")
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 118.11 109.855 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ef44abc-3d78-49f0-8316-262723672750")
+		(property "Reference" "JP5"
+			(at 116.205 111.125 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 116.205 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ccsom_Footprint_lib:SolderBridge3Pin"
+			(at 118.11 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 118.11 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 118.11 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 118.11 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 118.11 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 118.11 109.855 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4f8bdfe2-b51b-4677-b6f3-dcf63e6f3cfc")
+		)
+		(pin "2"
+			(uuid "9eb0c3af-eb2b-41bf-b2b0-fbcd76d95516")
+		)
+		(pin "1"
+			(uuid "fb6a9ea4-462a-45e0-bb4f-5190efac893e")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 71.755 75.565 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10412f20-0bd5-44d2-b22a-ff5aa14009d4")
+		(property "Reference" "#PWR02"
+			(at 71.755 81.915 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.755 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.755 75.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.755 75.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.755 75.565 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4883d2f-14de-41fe-b4c2-c2614336c515")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 124.46 119.38 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ed8e162-15c9-4923-b7ee-df962c6dabcd")
+		(property "Reference" "JP6"
+			(at 122.555 120.65 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 122.555 118.745 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ccsom_Footprint_lib:SolderBridge3Pin"
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 124.46 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 124.46 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "c48c66a0-0d3b-43b6-83b7-7aac650680bd")
+		)
+		(pin "2"
+			(uuid "277e098b-3ada-4288-9714-06afb75b5efc")
+		)
+		(pin "1"
+			(uuid "611e62af-4478-40c1-b4b9-25d2e7247d7b")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "JP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 154.305 61.595 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2a9dfe51-dba6-40fd-90d0-679163d96018")
+		(property "Reference" "R54"
+			(at 154.305 55.245 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10mR 1%"
+			(at 154.305 57.785 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 154.305 63.373 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.305 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 154.305 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "CRCW04021R00FKEDHP"
+			(at 154.305 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 154.305 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 154.305 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW04021R00FKEDHP"
+			(at 154.305 61.595 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "24062772-655e-4d48-a0bc-a1a8b30784c4")
+		)
+		(pin "1"
+			(uuid "6b30dcce-ac70-4d23-8d87-119cb724b41c")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 128.905 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4280854d-cf0e-4698-b8a3-5b7aef604a4e")
+		(property "Reference" "R52"
+			(at 153.67 122.555 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10mR 1%"
+			(at 153.67 125.095 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 153.67 130.683 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 153.67 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 153.67 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 128.905 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e6ff7ddf-9afb-43bb-8063-8273141a2e47")
+		)
+		(pin "1"
+			(uuid "006fdb49-eb3c-401c-9a18-46622a2aa2ac")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 71.755 66.675 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5bb79565-63dd-47bf-b718-3ba3bf4abd17")
+		(property "Reference" "C1"
+			(at 67.945 65.405 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2u2"
+			(at 67.945 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 70.7898 70.485 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.755 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 71.755 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage/Precision" "10V X5R"
+			(at 67.945 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Mouser Part Number" "GRM155Z71A225KE44D"
+			(at 71.755 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 71.755 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 71.755 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GRM155Z71A225KE44D"
+			(at 71.755 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0f1df7c7-7c61-4ab4-999e-601c2b81b5e9")
+		)
+		(pin "1"
+			(uuid "c81e7bc9-b0eb-439a-aa54-3932caa10686")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 90.805 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8839e7aa-a612-4ef7-a46a-a111037a67cf")
+		(property "Reference" "R48"
+			(at 153.67 84.455 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10mR 1%"
+			(at 153.67 86.995 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 153.67 92.583 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 153.67 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 153.67 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 90.805 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "14e197b3-498f-49b0-8f43-c1e45ff7e1ea")
+		)
+		(pin "1"
+			(uuid "f87e61f7-6abb-4446-9602-5f6717be9356")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 130.81 128.905 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97c5ef86-0169-4d83-80c1-de4303386565")
+		(property "Reference" "JP7"
+			(at 128.905 130.175 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 128.905 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ccsom_Footprint_lib:SolderBridge3Pin"
+			(at 130.81 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 130.81 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 130.81 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 130.81 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 130.81 128.905 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 130.81 128.905 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a8d79429-fbfd-4590-92ee-2a21facd68b5")
+		)
+		(pin "2"
+			(uuid "0beb422a-19fb-4186-b6de-4d51f54aa526")
+		)
+		(pin "1"
+			(uuid "c71e0890-daae-40c4-a5c8-0888c9060aa3")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "JP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 99.06 81.28 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "985cc3cf-ec51-4de2-9586-6ed2e97f7320")
+		(property "Reference" "JP2"
+			(at 97.155 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 97.155 80.645 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ccsom_Footprint_lib:SolderBridge3Pin"
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 99.06 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "54bf5f90-141e-4bdc-a08d-ae72e45b9912")
+		)
+		(pin "2"
+			(uuid "05e2f106-d0a8-4112-aa1d-080295bcbb96")
+		)
+		(pin "1"
+			(uuid "cd7c3bc2-b425-4249-9e05-7b84c2e2d43c")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 109.855 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9bdcc70b-5472-47d7-858e-3430d7886c3e")
+		(property "Reference" "R50"
+			(at 153.67 103.505 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10mR 1%"
+			(at 153.67 106.045 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 153.67 111.633 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 153.67 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 153.67 109.855 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 109.855 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4a5b030b-7074-458f-88fa-5bd761a34636")
+		)
+		(pin "1"
+			(uuid "e9352e91-4ec2-4fb3-a605-36ba3a24526e")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9d5df1f-068e-43eb-87aa-dc69d102c65c")
+		(property "Reference" "R49"
+			(at 153.67 93.98 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10mR 1%"
+			(at 153.67 96.52 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 153.67 102.108 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 153.67 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "40a32858-c5bd-4881-951e-a950b79c94f2")
+		)
+		(pin "1"
+			(uuid "e0c42460-042e-4c85-8bab-3684cc084f16")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 105.41 90.805 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9f17ffb-4443-4099-ad25-a14da75034e8")
+		(property "Reference" "JP3"
+			(at 103.505 92.075 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 103.505 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ccsom_Footprint_lib:SolderBridge3Pin"
+			(at 105.41 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 105.41 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 105.41 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 105.41 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 105.41 90.805 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 105.41 90.805 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "56db2ff3-8a08-42c0-b8ed-53e4861e359e")
+		)
+		(pin "2"
+			(uuid "5de8ee00-661c-456e-ba1e-796dd45f42b5")
+		)
+		(pin "1"
+			(uuid "ed85faeb-c3e3-4057-9a8e-2b0fd679127e")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+2V5")
+		(at 71.755 59.055 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0060358-a7d8-4ca4-bb88-bef436d5d370")
+		(property "Reference" "#PWR01"
+			(at 71.755 62.865 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+2V5"
+			(at 68.961 55.499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.755 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.755 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+2V5\""
+			(at 71.755 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3bb4597-35ad-4a55-a6fd-179e1e1f69d2")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 111.76 100.33 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b518b977-0f7d-41a4-97e0-e3c642dc0689")
+		(property "Reference" "JP4"
+			(at 109.855 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 109.855 99.695 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ccsom_Footprint_lib:SolderBridge3Pin"
+			(at 111.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 111.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 111.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 111.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 111.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 111.76 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "9075d675-1cf1-4fd1-bac1-999b101764d4")
+		)
+		(pin "2"
+			(uuid "fea02eac-6c1e-4b05-ae34-fc6448098ba1")
+		)
+		(pin "1"
+			(uuid "046b2842-f2b4-49bd-94a2-fd3933ea4c59")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 85.725 66.675 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd948ed3-5ab9-43df-959b-3226681c3d5e")
+		(property "Reference" "C2"
+			(at 81.915 65.405 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 81.915 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 84.7598 70.485 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.725 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 85.725 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage/Precision" "10V X5R"
+			(at 81.915 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Mouser Part Number" "GRM155R71C104KA88J"
+			(at 85.725 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 85.725 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 85.725 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GRM155R71C104KA88J"
+			(at 85.725 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "37f67f77-d202-4c2c-b3be-8eef226542f0")
+		)
+		(pin "1"
+			(uuid "ffd2cec9-8375-4bef-9c09-8ea3d7ca6c1d")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 119.38 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "daa4389d-6c7f-4946-a4f0-a8aa474dabdb")
+		(property "Reference" "R51"
+			(at 153.67 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10mR 1%"
+			(at 153.67 115.57 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 153.67 121.158 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 153.67 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 153.67 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f812cc18-022e-47ee-b774-544e6367807a")
+		)
+		(pin "1"
+			(uuid "b90f1f99-b5ba-480c-9686-f38298943840")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 81.28 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4e31b27-e52a-481c-af94-e0c48f1a832c")
+		(property "Reference" "R47"
+			(at 153.67 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10mR 1%"
+			(at 153.67 77.47 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 153.67 83.058 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2c20c2dc-da2d-4479-8fc6-6130f94e8702")
+		)
+		(pin "1"
+			(uuid "6cdb020d-4e14-4411-bb20-839799b72a3b")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 71.755 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eddb77a5-f34c-4f8a-9da3-0d106b9eb8a1")
+		(property "Reference" "R46"
+			(at 153.67 65.405 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10mR 1%"
+			(at 153.67 67.945 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 153.67 73.533 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 153.67 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 153.67 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 153.67 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "CRCW04021R00FKEDHP"
+			(at 153.67 71.755 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e4f2f0fe-499e-4726-ae8e-063a1f3c3538")
+		)
+		(pin "1"
+			(uuid "6d27f93b-4c8a-4a4d-af08-ab412891d4b2")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 92.71 71.755 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb6b797b-ee83-481a-9fdc-ba0822d33118")
+		(property "Reference" "JP1"
+			(at 90.805 73.025 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 90.805 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ccsom_Footprint_lib:SolderBridge3Pin"
+			(at 92.71 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 92.71 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 92.71 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 92.71 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 92.71 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 92.71 71.755 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "531aa3f5-a45d-4286-be7e-43a5f1728394")
+		)
+		(pin "2"
+			(uuid "7e84b770-4fb1-4b98-8cdb-cddefe970a08")
+		)
+		(pin "1"
+			(uuid "4225895b-3139-4746-9591-6bcd29fc34da")
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.165 57.785)
+		(size 29.21 74.295)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fd33efea-dc8a-4f1b-9e20-cbd2d480a3fa")
+		(property "Sheetname" "FPGA_IO_Config"
+			(at 177.165 57.0734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FPGA_IO_Config.kicad_sch"
+			(at 177.165 132.6646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 177.165 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "VDD_WC" input
+			(at 177.165 71.755 180)
+			(uuid "30b853bc-ff99-4c92-8936-b8667de3ad54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_WB" input
+			(at 177.165 81.28 180)
+			(uuid "f30b2be7-146e-44eb-96b2-bc06a3e2fd0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_NB" input
+			(at 177.165 109.855 180)
+			(uuid "384f353d-3536-4cd6-9d55-f993c3bb8c18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_NA" input
+			(at 177.165 100.33 180)
+			(uuid "44bd09dc-1368-4387-aa47-e449e26ba8a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_EB" input
+			(at 177.165 128.905 180)
+			(uuid "65976dbb-d94e-4d6f-86ad-ea435f72e797")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_SA" input
+			(at 177.165 90.805 180)
+			(uuid "4cc3c8bc-7369-46c4-8b26-f2c0baa7efd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_EA" input
+			(at 177.165 119.38 180)
+			(uuid "2c3ac518-51e5-40e5-8613-bcdfa2132f1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK0" input
+			(at 206.375 125.73 0)
+			(uuid "03e5e8cf-2710-42ac-b766-dba8540b9202")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{South_B}" bidirectional
+			(at 206.375 102.87 0)
+			(uuid "b02af8cc-ad7a-4710-9f4b-d3907e9cbdd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{South_A}" bidirectional
+			(at 206.375 100.33 0)
+			(uuid "4074540e-f29f-46da-b2ff-e72fbf338bd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{West_B}" bidirectional
+			(at 206.375 107.95 0)
+			(uuid "84d4a7cb-9744-4a0f-a5e4-86e911b82072")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{West_C}" bidirectional
+			(at 206.375 110.49 0)
+			(uuid "4646cee3-d499-450b-b3ce-259ce791f314")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{North_A}" bidirectional
+			(at 206.375 85.09 0)
+			(uuid "ab33213f-764c-438d-b1f7-c75dab4b0822")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{North_B}" bidirectional
+			(at 206.375 87.63 0)
+			(uuid "e1dcc3a1-2522-4f53-90ea-9615b1743074")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{East_B}" bidirectional
+			(at 206.375 95.25 0)
+			(uuid "4cc2b4f1-0b3e-47f8-9612-34a15af3ee18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{East_A}" bidirectional
+			(at 206.375 92.71 0)
+			(uuid "0245fe3f-0289-4fad-9350-dfa87166d881")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VDD_SB" input
+			(at 177.165 61.595 180)
+			(uuid "3e9d1636-2fb9-4e5d-aa42-b2f0505b0908")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "SOM"
+				(path "/c757b8cf-3468-4400-9bb6-90fe91f2fe05/ddf7695b-2f4c-40e7-a90d-2a18bfec2aa9/9143155b-58f2-4306-8329-3f6b13e194fc"
+					(page "4")
+				)
+			)
+		)
+	)
+)
