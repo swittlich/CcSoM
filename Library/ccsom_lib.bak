@@ -2,6 +2,408 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
+	(symbol "2N7002"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "MOSFET"
+			(at 11.43 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 11.43 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "ccsom_Footprint_lib:SOT-23TO-236_318-08_ONS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "2N7002"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT-23TO-236_318-08_ONS SOT-23TO-236_318-08_ONS-M SOT-23TO-236_318-08_ONS-L"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "2N7002_0_1"
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 4.445 0)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.572 -2.54) (xy 4.572 2.54)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 2.032) (xy 6.858 2.032)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 1.524) (xy 5.08 2.54)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -0.508) (xy 5.08 0.508)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -2.032) (xy 6.858 -2.032)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -2.54) (xy 5.08 -1.524)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 0.508) (xy 5.08 0) (xy 6.35 -0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 0) (xy 6.858 0)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 6.35 0)
+				(radius 3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.858 2.54) (xy 8.382 2.54)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.858 2.032) (xy 6.858 2.54)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 6.858 -2.032)
+				(radius 0.0254)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.858 -2.54) (xy 6.858 0)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.858 -2.54) (xy 8.382 -2.54)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 7.62 2.54)
+				(radius 0.0254)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.0254)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 8.382 0.508) (xy 8.382 2.54)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 8.382 -2.54) (xy 8.382 -0.762)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 9.144 0.508) (xy 7.62 0.508)
+				)
+				(stroke
+					(width 0.2032)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 9.144 -0.762) (xy 7.62 -0.762) (xy 8.382 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin unspecified line
+				(at 0 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin unspecified line
+				(at 7.62 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin unspecified line
+				(at 7.62 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "CAS-D20TB"
 		(pin_names
 			(offset 0.254)
@@ -450,7 +852,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_BGA:BGA-324_15.0x15.0mm_Layout18x18_P0.8mm_Ball0.45mm_Pad0.4mm_NSMD"
+		(property "Footprint" "ccsom_Footprint_lib:Ironwood-BGA-324_15x15mm-Socket"
 			(at -5.08 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7134,8 +7536,8 @@
 					(type none)
 				)
 			)
-			(pin unspecified line
-				(at 11.43 -17.78 90)
+			(pin bidirectional line
+				(at 0 0 0)
 				(length 5.08)
 				(name "1"
 					(effects
@@ -7152,7 +7554,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 0 -2.54 0)
 				(length 5.08)
 				(name "2"
@@ -7170,7 +7572,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 0 -5.08 0)
 				(length 5.08)
 				(name "3"
@@ -7188,7 +7590,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 0 -7.62 0)
 				(length 5.08)
 				(name "4"
@@ -7206,7 +7608,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 0 -10.16 0)
 				(length 5.08)
 				(name "5"
@@ -7224,7 +7626,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 24.13 -10.16 180)
 				(length 5.08)
 				(name "6"
@@ -7242,7 +7644,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 24.13 -7.62 180)
 				(length 5.08)
 				(name "7"
@@ -7260,7 +7662,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 24.13 -5.08 180)
 				(length 5.08)
 				(name "8"
@@ -7278,7 +7680,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 24.13 -2.54 180)
 				(length 5.08)
 				(name "9"
@@ -7296,7 +7698,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 24.13 0 180)
 				(length 5.08)
 				(name "10"
@@ -8120,7 +8522,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "MCP4019T-103E_LT"
+	(symbol "MCP4017T-103E_LT"
 		(pin_names
 			(offset 0.254)
 		)
@@ -8130,7 +8532,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 27.94 10.16 0)
+			(at 14.478 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8139,8 +8541,8 @@
 				)
 			)
 		)
-		(property "Value" "MCP4019T-103E/LT"
-			(at 27.94 7.62 0)
+		(property "Value" "MCP4017T-103E/LT"
+			(at 14.478 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8149,7 +8551,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ccsom_Footprint_lib:SC70-5_MC_MCH"
+		(property "Footprint" "SC70-6_MC_MCH"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8161,8 +8563,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22147a.pdf"
-			(at 0 -6.35 0)
+		(property "Datasheet" "MCP4017T-103E/LT"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -8194,7 +8596,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "MCP4019T-103E/LT"
+		(property "ki_keywords" "MCP4017T-103E/LT"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8205,7 +8607,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "SC70-5_MC_MCH SC70-5_MC_MCH-M SC70-5_MC_MCH-L"
+		(property "ki_fp_filters" "SC70-6_MC_MCH SC70-6_MC_MCH-M SC70-6_MC_MCH-L"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8216,9 +8618,9 @@
 				)
 			)
 		)
-		(symbol "MCP4019T-103E_LT_0_1"
+		(symbol "MCP4017T-103E_LT_0_1"
 			(pin power_in line
-				(at 27.94 2.54 180)
+				(at 28.575 -1.27 180)
 				(length 7.62)
 				(name "VDD"
 					(effects
@@ -8236,7 +8638,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -6.35 0)
+				(at 0 -8.89 0)
 				(length 7.62)
 				(name "VSS"
 					(effects
@@ -8254,7 +8656,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 -3.81 180)
+				(at 28.575 -8.89 180)
 				(length 7.62)
 				(name "SCL"
 					(effects
@@ -8272,7 +8674,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 27.94 -6.35 180)
+				(at 28.575 -5.08 180)
 				(length 7.62)
 				(name "SDA"
 					(effects
@@ -8290,9 +8692,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 0 2.54 0)
+				(at 0 -5.08 0)
 				(length 7.62)
-				(name "W"
+				(name "B"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8307,11 +8709,29 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -1.27 0)
+				(length 7.62)
+				(name "W"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
-		(symbol "MCP4019T-103E_LT_1_1"
+		(symbol "MCP4017T-103E_LT_1_1"
 			(rectangle
-				(start 7.62 4.445)
-				(end 20.32 -8.255)
+				(start 7.62 1.905)
+				(end 20.955 -11.43)
 				(stroke
 					(width 0)
 					(type default)

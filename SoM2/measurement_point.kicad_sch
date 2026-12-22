@@ -462,7 +462,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 0 0 0)
 					(length 5.08)
 					(name "1"
@@ -480,7 +480,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 0 -2.54 0)
 					(length 5.08)
 					(name "2"
@@ -498,7 +498,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 0 -5.08 0)
 					(length 5.08)
 					(name "3"
@@ -516,7 +516,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 0 -7.62 0)
 					(length 5.08)
 					(name "4"
@@ -534,7 +534,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 0 -10.16 0)
 					(length 5.08)
 					(name "5"
@@ -552,7 +552,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 24.13 -10.16 180)
 					(length 5.08)
 					(name "6"
@@ -570,7 +570,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 24.13 -7.62 180)
 					(length 5.08)
 					(name "7"
@@ -588,7 +588,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 24.13 -5.08 180)
 					(length 5.08)
 					(name "8"
@@ -606,7 +606,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 24.13 -2.54 180)
 					(length 5.08)
 					(name "9"
@@ -624,7 +624,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 24.13 0 180)
 					(length 5.08)
 					(name "10"

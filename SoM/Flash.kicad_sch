@@ -456,7 +456,7 @@
 					)
 				)
 			)
-			(property "Footprint" "ccsom_Footprint_lib:SOP-8(150_200MIL)"
+			(property "Footprint" "Package_SO:SOP-8_5.28x5.23mm_P1.27mm"
 				(at 12.7 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
