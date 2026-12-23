@@ -12596,7 +12596,7 @@
 			(checksum "7CCD19D1FF92FC1F9A8DF09AB867F088")
 		)
 	)
-	(model "kicad-embed://CCGM1A1_2.step"
+	(model "${KIPRJMOD}/../Library/3DModels/SG-BGA-6229_PCB1.0mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
